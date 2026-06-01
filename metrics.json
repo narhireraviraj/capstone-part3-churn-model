@@ -1,0 +1,16 @@
+{
+    "model_name": "XGBoost Classifier",
+    "baseline_model_name": "Logistic Regression",
+    "roc_auc_xgboost": 0.8477,
+    "roc_auc_baseline_lr": 0.872,
+    "optimal_threshold": 0.369,
+    "precision_at_optimal": 0.707,
+    "recall_at_optimal": 0.837,
+    "f1_score_at_optimal": 0.766,
+    "precision_at_default_0.5": 0.732,
+    "recall_at_default_0.5": 0.741,
+    "f1_score_at_default_0.5": 0.736,
+    "selected_threshold": 0.369,
+    "threshold_justification": "Threshold lowered from 0.5 to 0.369 to maximize Recall (0.837). The business cost of a False Negative (losing a customer's LTV) is much higher than a False Positive (giving an unnecessary discount).",
+    "confusion_matrix_notes": "Detailed breakdown of False Positives and False Negatives is available in error_analysis.md"
+}
